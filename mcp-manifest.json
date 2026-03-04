@@ -1,0 +1,149 @@
+{
+  "name": "writio",
+  "display_name": "Writio — LinkedIn Content & Scheduling",
+  "description": "AI-native LinkedIn content creation, scheduling, and analytics. Draft posts, generate hooks, schedule publishing, track analytics, and manage company pages — all through natural language.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Writio",
+    "url": "https://writio.ai",
+    "email": "hello@writio.ai"
+  },
+  "homepage": "https://writio.ai",
+  "repository": "https://github.com/writio/mcp-server",
+  "license": "MIT",
+  "categories": [
+    "social-media",
+    "marketing",
+    "content-creation",
+    "analytics",
+    "productivity"
+  ],
+  "tags": [
+    "linkedin",
+    "scheduling",
+    "content",
+    "hooks",
+    "hashtags",
+    "carousel",
+    "analytics",
+    "company-page",
+    "organization",
+    "ai-writing"
+  ],
+  "transport": "stdio",
+  "install": {
+    "command": "npx",
+    "args": ["-y", "@writio/mcp-server"],
+    "env": {
+      "WRITIO_API_TOKEN": {
+        "description": "API token from Writio Settings → API Access",
+        "required": true,
+        "secret": true
+      },
+      "WRITIO_API_URL": {
+        "description": "Base URL for the Writio API",
+        "required": false,
+        "default": "https://app.writio.ai"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "create_draft",
+      "description": "Create a new LinkedIn post draft with optional industry context and tone"
+    },
+    {
+      "name": "generate_hooks",
+      "description": "Generate 5 attention-grabbing LinkedIn hook lines for a topic"
+    },
+    {
+      "name": "generate_hashtags",
+      "description": "Generate 20-30 relevant hashtags optimized for LinkedIn reach"
+    },
+    {
+      "name": "generate_carousel",
+      "description": "Generate a complete LinkedIn carousel with intro, content slides, and CTA"
+    },
+    {
+      "name": "enhance_post",
+      "description": "Remix/rewrite a LinkedIn post with tone, style, and formatting improvements"
+    },
+    {
+      "name": "get_post_feedback",
+      "description": "Get AI-powered feedback on hook quality, hashtags, clarity, and more"
+    },
+    {
+      "name": "list_posts",
+      "description": "List posts filtered by status: draft, scheduled, or published"
+    },
+    {
+      "name": "get_post",
+      "description": "Get full details of a specific post by ID"
+    },
+    {
+      "name": "schedule_post",
+      "description": "Schedule a post for the next available time slot on LinkedIn"
+    },
+    {
+      "name": "post_now",
+      "description": "Immediately publish a post to LinkedIn"
+    },
+    {
+      "name": "list_queue",
+      "description": "List upcoming scheduled posts in the publishing queue"
+    },
+    {
+      "name": "get_next_slot",
+      "description": "Get the next available posting time slot"
+    },
+    {
+      "name": "get_schedule",
+      "description": "View your weekly posting schedule configuration"
+    },
+    {
+      "name": "retry_failed_post",
+      "description": "Retry a failed scheduled post with a new time slot"
+    },
+    {
+      "name": "get_dashboard",
+      "description": "Overview of total posts, queued posts, and LinkedIn connection status"
+    },
+    {
+      "name": "get_analytics",
+      "description": "Detailed engagement metrics and best posting times"
+    },
+    {
+      "name": "get_followers",
+      "description": "Current LinkedIn follower count"
+    },
+    {
+      "name": "get_usage",
+      "description": "Account tier, usage stats, and remaining limits"
+    },
+    {
+      "name": "list_organizations",
+      "description": "List LinkedIn company pages you can post as"
+    },
+    {
+      "name": "get_org_analytics",
+      "description": "Analytics for a LinkedIn company page: shares, followers, top posts"
+    },
+    {
+      "name": "get_inspirations",
+      "description": "Curated news-based LinkedIn post ideas for your niche"
+    },
+    {
+      "name": "use_inspiration_as_draft",
+      "description": "Convert a content inspiration into a draft post"
+    }
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_tier": "Core posting, scheduling, hooks, hashtags, and analytics",
+    "pro_features": "Carousel builder, enhanced AI feedback, unlimited drafts"
+  },
+  "requirements": {
+    "node": ">=18.0.0",
+    "account": "Free Writio account at https://app.writio.ai"
+  }
+}
