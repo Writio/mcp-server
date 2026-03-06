@@ -1,0 +1,25 @@
+# Smithery configuration for Writio MCP Server
+# https://smithery.ai/docs/config
+
+startCommand:
+  type: http
+  url: https://writio-mcp-server.vercel.app/mcp
+  configSchema:
+    type: object
+    required:
+      - writioApiToken
+    properties:
+      writioApiToken:
+        type: string
+        title: Writio API Token
+        description: >-
+          Your Writio API token for authentication.
+          Get it from https://app.writio.ai/settings under 'API Access'.
+        format: password
+      writioApiUrl:
+        type: string
+        title: Writio API URL
+        description: >-
+          Base URL for the Writio API. Only change this if using a
+          development or self-hosted server.
+        default: https://app.writio.ai

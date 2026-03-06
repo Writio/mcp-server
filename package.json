@@ -1,6 +1,7 @@
 {
   "name": "@writio/mcp-server",
-  "version": "0.1.1",
+  "version": "0.1.3",
+  "mcpName": "io.github.alexlarcheveque/writio",
   "description": "MCP server for Writio — AI-native LinkedIn content creation, scheduling, and analytics for Claude Desktop, Cursor, and other MCP clients",
   "type": "module",
   "bin": {
@@ -53,6 +54,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
+    "@vercel/node": "^5.0.0",
     "typescript": "^5.7.0"
   }
 }
